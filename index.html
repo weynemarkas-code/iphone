@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premium iPhone store - shop iPhone models, accessories and deals.">
+  <title>iPhone Mall — Premium iPhones</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#">iPhone<span>Mall</span></a>
+    <nav>
+      <a href="#products">iPhones</a>
+      <a href="#deals">Deals</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn">🛒 Cart <b id="cartCount">0</b></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">PREMIUM IPHONE STORE</p>
+        <h1>Find your<br><span>perfect iPhone.</span></h1>
+        <p class="hero-text">Shop the latest iPhones with great prices, original boxes, and reliable delivery.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#products">Shop iPhone</a>
+          <a class="btn secondary" href="#deals">View deals</a>
+        </div>
+        <div class="trust-row">
+          <span>✓ Genuine products</span>
+          <span>✓ Secure checkout</span>
+          <span>✓ Fast delivery</span>
+        </div>
+      </div>
+      <div class="hero-phone">
+        <div class="phone">
+          <div class="camera"><i></i><i></i></div>
+          <div class="apple"></div>
+          <small>iPhone</small>
+        </div>
+        <div class="glow"></div>
+      </div>
+    </section>
+
+    <section class="categories">
+      <div><span>📱</span><b>iPhone</b><small>Latest models</small></div>
+      <div><span>📦</span><b>With Box</b><small>Complete package</small></div>
+      <div><span>⚡</span><b>Best Deals</b><small>Save more</small></div>
+      <div><span>🚚</span><b>Delivery</b><small>Fast & reliable</small></div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">SHOP</p>
+          <h2>Popular iPhones</h2>
+        </div>
+        <div class="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="new">New</button>
+          <button class="filter" data-filter="deal">Deals</button>
+        </div>
+      </div>
+      <div class="products" id="productGrid"></div>
+    </section>
+
+    <section class="deal-banner" id="deals">
+      <div>
+        <p class="eyebrow">LIMITED OFFER</p>
+        <h2>Free delivery on selected iPhones.</h2>
+        <p>Shop today and enjoy convenient delivery on qualifying orders.</p>
+      </div>
+      <a class="btn light" href="#products">Shop deals →</a>
+    </section>
+
+    <section class="section why" id="why-us">
+      <p class="eyebrow">WHY IPHONEMALL</p>
+      <h2>Shopping made simple.</h2>
+      <div class="benefits">
+        <article><div>✓</div><h3>Quality first</h3><p>Clear product information and honest listings.</p></article>
+        <article><div>🔒</div><h3>Secure shopping</h3><p>A clean, simple checkout experience built for trust.</p></article>
+        <article><div>🚚</div><h3>Easy delivery</h3><p>Convenient delivery options for your order.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div>
+      <a class="logo" href="#">iPhone<span>Mall</span></a>
+      <p>Your destination for premium iPhones.</p>
+    </div>
+    <div>
+      <b>Store</b>
+      <a href="#products">iPhones</a>
+      <a href="#deals">Deals</a>
+    </div>
+    <div>
+      <b>Help</b>
+      <a href="#">Delivery</a>
+      <a href="#">Returns</a>
+      <a href="mailto:hello@example.com">Contact</a>
+    </div>
+    <p class="copyright">M-Pesa payments: <strong>0725358095</strong> · © 2026 iPhoneMall. All rights reserved.</p>
+  </footer>
+
+  <div class="cart-panel" id="cartPanel">
+    <div class="cart-header"><h3>Your Cart</h3><button id="closeCart">×</button></div>
+    <div id="cartItems"></div>
+    <div class="cart-total">Total <strong id="cartTotal">KSh 0</strong></div>
+    <button class="btn primary full" id="checkout">Checkout</button>
+  </div>
+  <div class="overlay" id="overlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
